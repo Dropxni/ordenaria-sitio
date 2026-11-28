@@ -53,6 +53,7 @@
       <thead><tr><th>Proveedor</th><th>Para qué</th></tr></thead>
       <tbody>
         <tr><td>Meta Platforms (WhatsApp Business Platform)</td><td>Recibir y enviar los mensajes de WhatsApp.</td></tr>
+        <tr><td>Twilio</td><td>Proveedor oficial de WhatsApp por el que pueden pasar los mensajes.</td></tr>
         <tr><td>Anthropic (modelo de IA Claude)</td><td>Redactar las respuestas del asistente a partir de la conversación y del menú del restaurante.</td></tr>
         <tr><td>Vapi</td><td>Contestar y transcribir las llamadas telefónicas.</td></tr>
         <tr><td>Servicio de alojamiento</td><td>Operar el servidor y la base de datos del sistema.</td></tr>
@@ -66,7 +67,7 @@
     <h2>7. Cómo los protegemos</h2>
     <ul>
       <li>Todas las conexiones viajan cifradas (HTTPS).</li>
-      <li>Los mensajes que llegan de WhatsApp se aceptan solo si traen la firma válida de Meta; las llamadas, solo con un secreto compartido.</li>
+      <li>Los mensajes que llegan de WhatsApp se aceptan solo si traen la firma válida de Meta o de Twilio; las llamadas, solo con un secreto compartido.</li>
       <li>El panel exige usuario y contraseña, con bloqueo tras intentos fallidos, y cada persona ve solo los datos de su restaurante.</li>
       <li>Los registros técnicos no guardan números completos de los clientes.</li>
     </ul>
