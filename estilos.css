@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light dark;
+  --tinta: #1b1830;
+  --tinta-2: #4a4760;
+  --suave: #6b6880;
+  --fondo: #f6f5fb;
+  --hoja: #ffffff;
+  --linea: #e4e2ee;
+  --marca: #5145e5;
+  --marca-suave: #eeecff;
+  --radio: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tinta: #ecebf5;
+    --tinta-2: #c9c6da;
+    --suave: #a19eb5;
+    --fondo: #12111a;
+    --hoja: #1b1a26;
+    --linea: #2e2c3d;
+    --marca: #8f87ff;
+    --marca-suave: #26234a;
+  }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--marca); }
+a:focus-visible { outline: 2px solid var(--marca); outline-offset: 2px; border-radius: 4px; }
+
+.barra {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  max-width: 1040px; margin: 0 auto; padding: 18px 24px;
+}
+.logo { display: flex; align-items: center; gap: 10px; color: var(--tinta); text-decoration: none; font-weight: 700; font-size: 18px; }
+.logo span.marca { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--marca); color: #fff; font-size: 15px; }
+.barra nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 15px; }
+.barra nav a { color: var(--tinta-2); text-decoration: none; }
+.barra nav a:hover { color: var(--marca); }
+
+.contenedor { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+.portada { padding: 56px 0 40px; }
+.etiqueta { display: inline-block; background: var(--marca-suave); color: var(--marca); font-weight: 600; font-size: 13px; padding: 4px 12px; border-radius: 999px; }
+.portada h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.1; margin: 16px 0; letter-spacing: -0.02em; max-width: 16ch; }
+.portada p.intro { font-size: 19px; color: var(--tinta-2); max-width: 60ch; margin: 0; }
+
+.seccion { padding: 40px 0; }
+.seccion > h2 { font-size: 26px; margin: 0 0 20px; letter-spacing: -0.01em; }
+.rejilla { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+.tarjeta { background: var(--hoja); border: 1px solid var(--linea); border-radius: var(--radio); padding: 22px; }
+.tarjeta h3 { margin: 0 0 6px; font-size: 18px; }
+.tarjeta p { margin: 0; color: var(--tinta-2); }
+.paso { font-weight: 700; color: var(--marca); font-size: 14px; }
+
+.lista-limpia { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.lista-limpia li { padding-left: 26px; position: relative; color: var(--tinta-2); }
+.lista-limpia li::before { content: ""; position: absolute; left: 4px; top: 10px; width: 9px; height: 9px; border-radius: 50%; background: var(--marca); }
+
+.documento { max-width: 760px; margin: 24px auto 48px; background: var(--hoja); border: 1px solid var(--linea); border-radius: var(--radio); padding: 36px 32px; }
+.documento h1 { font-size: 32px; line-height: 1.2; margin: 6px 0 4px; letter-spacing: -0.01em; }
+.documento .fecha { color: var(--suave); font-size: 14px; margin: 0 0 24px; }
+.documento h2 { font-size: 20px; margin: 32px 0 8px; }
+.documento p, .documento li { color: var(--tinta-2); }
+.documento b { color: var(--tinta); }
+.aviso { background: var(--marca-suave); border-radius: 12px; padding: 14px 16px; color: var(--tinta); }
+table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--linea); vertical-align: top; }
+th { color: var(--tinta); font-weight: 600; }
+td { color: var(--tinta-2); }
+
+footer.pie { border-top: 1px solid var(--linea); margin-top: 24px; }
+footer.pie .contenedor { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 24px; color: var(--suave); font-size: 14px; }
+footer.pie a { color: var(--suave); }
+
+@media (max-width: 640px) {
+  .barra { padding: 14px 16px; }
+  .contenedor { padding: 0 16px; }
+  .portada { padding: 32px 0 24px; }
+  .documento { margin: 0; border-radius: 0; border-left: 0; border-right: 0; padding: 24px 16px; }
+  table { font-size: 14px; }
+  footer.pie .contenedor { padding: 20px 16px; }
+}
