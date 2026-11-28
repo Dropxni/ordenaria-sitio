@@ -79,7 +79,8 @@ footer.pie .contenedor { display: flex; flex-wrap: wrap; justify-content: space-
 footer.pie a { color: var(--suave); }
 
 @media (max-width: 640px) {
-  .barra { padding: 14px 16px; }
+  .barra { padding: 14px 16px; flex-wrap: wrap; row-gap: 8px; }
+  .barra nav { width: 100%; gap: 16px; font-size: 14px; }
   .contenedor { padding: 0 16px; }
   .portada { padding: 32px 0 24px; }
   .documento { margin: 0; border-radius: 0; border-left: 0; border-right: 0; padding: 24px 16px; }
